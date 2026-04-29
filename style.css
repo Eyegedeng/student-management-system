@@ -1,0 +1,298 @@
+/* 全局样式 - 简约高级风格 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --bg-color: #fafafa;
+    --card-bg: #ffffff;
+    --text-primary: #2c3e50;
+    --text-secondary: #7f8c8d;
+    --border-color: #e8e8e8;
+    --hover-color: #f5f5f5;
+    --success-color: #27ae60;
+    --danger-color: #e74c3c;
+}
+
+body {
+    font-family: 'PingFang SC', 'SF Pro Display', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif;
+    font-weight: 400;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 100px 20px 40px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* 容器 */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 标题样式 */
+h1, h2, h3 {
+    text-align: center;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 30px;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    font-weight: 450;
+}
+
+/* 表单样式 */
+form {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: block;
+    margin: 18px 0 6px;
+    font-weight: 450;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 1rem;
+    background: transparent;
+    transition: all 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+/* 按钮样式 */
+button {
+    width: 100%;
+    padding: 13px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 450;
+    margin-top: 28px;
+    transition: all 0.2s ease;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    background: #34495e;
+    transform: translateY(-0.5px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* 返回链接 */
+.back {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.back a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.back a:hover {
+    color: var(--accent-color);
+}
+
+/* 表格样式 */
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+th {
+    background: var(--bg-color);
+    color: var(--text-secondary);
+    font-weight: 450;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+td {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+}
+
+tr:hover {
+    background: var(--hover-color);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* 搜索框样式 */
+.search-box {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.search-box form {
+    display: inline-flex;
+    max-width: 400px;
+    box-shadow: none;
+}
+
+.search-box input {
+    width: 240px;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px 0 0 8px;
+    border-right: none;
+    font-size: 1rem;
+}
+
+.search-box button {
+    width: auto;
+    padding: 8px 16px;
+    margin-top: 0;
+    margin-left: -1px;
+    border-radius: 0 8px 8px 0;
+    background: var(--primary-color);
+    border: none;
+    white-space: nowrap;
+}
+
+.search-box button:hover {
+    background: #34495e;
+}
+
+/* 操作按钮样式 */
+.btn-edit,
+.btn-delete {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+}
+
+.btn-edit {
+    color: var(--accent-color);
+    background: rgba(52, 152, 219, 0.08);
+    border: 1px solid rgba(52, 152, 219, 0.2);
+}
+
+.btn-edit:hover {
+    background: rgba(52, 152, 219, 0.15);
+    border-color: var(--accent-color);
+    transform: translateY(-0.5px);
+}
+
+.btn-edit:active {
+    transform: translateY(0);
+}
+
+.btn-delete {
+    color: var(--danger-color);
+    background: rgba(231, 76, 60, 0.08);
+    border: 1px solid rgba(231, 76, 60, 0.2);
+    margin-left: 6px;
+}
+
+.btn-delete:hover {
+    background: rgba(231, 76, 60, 0.15);
+    border-color: var(--danger-color);
+    transform: translateY(-0.5px);
+}
+
+.btn-delete:active {
+    transform: translateY(0);
+}
+
+/* 页面链接样式 */
+p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+p a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+p a:hover {
+    color: #2980b9;
+}
+
+/* 状态提示样式 */
+.error,
+.success {
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.error {
+    color: var(--danger-color);
+    background: rgba(231, 76, 60, 0.08);
+}
+
+.success {
+    color: var(--success-color);
+    background: rgba(39, 174, 96, 0.08);
+}
