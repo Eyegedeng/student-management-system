@@ -46,7 +46,7 @@
 ## 安装运行步骤
 
 ### 1. 克隆项目
-git clone 项目地址
+git clone https://github.com/Eyegedeng/student-management-system.git
 
 ### 2. 导入数据库
 创建 students 数据库
