@@ -17,12 +17,11 @@
 
 ## 技术栈
 
-- PHP
-- MySQL
-- HTML
-- CSS
-- JavaScript
-- Apache（XAMPP）
+- **后端**：PHP 8 + MySQL
+- **数据库连接**：mysqli
+- **前端**：HTML5 + CSS3（自定义样式）
+- **开发环境**：XAMPP / Apache
+- **版本控制**：Git
 
 ---
 
